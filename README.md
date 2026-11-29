@@ -113,5 +113,18 @@ leaves the laptop. Back it up once: `lidless key backup`.
   window is held, and the next thing you type finishes the move or undoes
   it.
 - **After a return you want the laptop as it was before:** `lidless undo`.
+- **Your sandbox's disk is nearly full:** `lidless status` says so from
+  85%. `lidless disk` shows what uses it, largest first (`lidless disk
+  FOLDER` looks into one folder). The sandbox empties its own caches and
+  removes project copies you have not used lately when a move needs the
+  room; `lidless forget FOLDER` removes one project's copy now. Your
+  laptop's copy is never touched.
+- **A return says "not enough free disk space":** that is your laptop's
+  own disk. Lidless brings nothing back that would leave less than 5%
+  of it free (at least 5 GB, at most 20 GB); the session stays in the
+  cloud until there is room.
+- **Ctrl+C during a move** undoes it after the step under way, and the
+  session stays on the laptop. Ctrl+C again stops at once; the next
+  `lidless` command then finishes the move or undoes it.
 - **Anything else:** `lidless doctor` checks your sandbox; `lidless help`
   lists every command.
