@@ -9,21 +9,21 @@ class Lidless < Formula
   on_macos do
     on_arm do
       url "https://github.com/Matiyas-H/lidless-installer/releases/download/v0.28.7/lidless_darwin_arm64.tar.gz"
-      sha256 "cbb0752f1378783ec23e62db080db5689a85078a6035b8b0dab91a14a294a944"
+      sha256 "50355da41b9a7bcb95694026537f25d29e29750a3cc543ee3b805e75671c10e3"
     end
     on_intel do
       url "https://github.com/Matiyas-H/lidless-installer/releases/download/v0.28.7/lidless_darwin_amd64.tar.gz"
-      sha256 "d70ae6944523a26b6c6168ff04c5f7b83ef0bec2662b12801301576610c9ba90"
+      sha256 "a2006118013f5b3f3fcc7d0c3c2eb16d94152315e58776e590dcaebd1a7e8fe6"
     end
   end
   on_linux do
     on_arm do
       url "https://github.com/Matiyas-H/lidless-installer/releases/download/v0.28.7/lidless_linux_arm64.tar.gz"
-      sha256 "b6bb9ba620c37571d00235e38831dd364266fa05b95cc90c6840d7b815a95a9f"
+      sha256 "43ccc52f40b8f35862324db7ec7f56c56f367113159272182c819dad060e7206"
     end
     on_intel do
       url "https://github.com/Matiyas-H/lidless-installer/releases/download/v0.28.7/lidless_linux_amd64.tar.gz"
-      sha256 "6530a89b5513705fa361c9e2a2e86182541afa66bdfdc92e2593cbf19bdef8c6"
+      sha256 "c3c841513b21ff4a64ef88e4287918756d59e0ba78d06fb1f2d8c7b2b0d805d4"
     end
   end
 
