@@ -4,26 +4,26 @@
 class Lidless < Formula
   desc "Move a running Claude Code session to your cloud sandbox and back"
   homepage "https://github.com/Matiyas-H/lidless-installer"
-  version "0.28.4"
+  version "0.28.5"
 
   on_macos do
     on_arm do
-      url "https://github.com/Matiyas-H/lidless-installer/releases/download/v0.28.4/lidless_darwin_arm64.tar.gz"
-      sha256 "c2d852c7acef572e088f2e4942993f2a470bb49069a29c4d2d6f8d9792eecc9b"
+      url "https://github.com/Matiyas-H/lidless-installer/releases/download/v0.28.5/lidless_darwin_arm64.tar.gz"
+      sha256 "0c4fc2f700c062b3691a56f675d1aaf0e20a7098cbe29499f683010ecc83f8f7"
     end
     on_intel do
-      url "https://github.com/Matiyas-H/lidless-installer/releases/download/v0.28.4/lidless_darwin_amd64.tar.gz"
-      sha256 "265d97bf4ed7a6cfd25b6c91980d5e71acca1753f8310226304e8be9f11e3fd0"
+      url "https://github.com/Matiyas-H/lidless-installer/releases/download/v0.28.5/lidless_darwin_amd64.tar.gz"
+      sha256 "9e92bbc4186c5e75cdf848921f03734cf6eccf36621b34ce8d057b1a85380be9"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/Matiyas-H/lidless-installer/releases/download/v0.28.4/lidless_linux_arm64.tar.gz"
-      sha256 "35170d6cc83c1efad317af4e75924f72bba93b0b32a811cd4ded9c96dc8a0228"
+      url "https://github.com/Matiyas-H/lidless-installer/releases/download/v0.28.5/lidless_linux_arm64.tar.gz"
+      sha256 "0748480be1a7601dd926fef861784c2db189532a5abec1148ee4ae834470cf93"
     end
     on_intel do
-      url "https://github.com/Matiyas-H/lidless-installer/releases/download/v0.28.4/lidless_linux_amd64.tar.gz"
-      sha256 "7db44a297cdf5114444c14bf3ce4a98f0ae876262a6a1a520598938f438cd6da"
+      url "https://github.com/Matiyas-H/lidless-installer/releases/download/v0.28.5/lidless_linux_amd64.tar.gz"
+      sha256 "437ae71ee08c493e33bc0c610fc71cc8fe56530ffc5367d77b014eb6ff20dd1d"
     end
   end
 
