@@ -15,6 +15,9 @@ brew tap Matiyas-H/lidless-installer https://github.com/Matiyas-H/lidless-instal
 brew install Matiyas-H/lidless-installer/lidless
 ```
 
+(Homebrew treats this as a build and wants the Command Line Tools of
+your macOS version; if it refuses, use the install script.)
+
 Or the install script (checks the download's SHA-256 before installing):
 
 ```sh
