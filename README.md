@@ -8,17 +8,23 @@ This repository holds the released `lidless` command-line tool only.
 
 ## Install
 
-Homebrew (macOS, Linux):
+On a Mac, with Homebrew:
 
 ```sh
-brew tap Matiyas-H/lidless-installer https://github.com/Matiyas-H/lidless-installer
+brew install --cask Matiyas-H/lidless-installer/lidless
+```
+
+It installs the program as released, signed with Lidless's Developer ID
+and notarized by Apple; nothing is built, so it needs no developer tools.
+
+On Linux, with Homebrew:
+
+```sh
 brew install Matiyas-H/lidless-installer/lidless
 ```
 
-(Homebrew treats this as a build and wants the Command Line Tools of
-your macOS version; if it refuses, use the install script.)
-
-Or the install script (checks the download's SHA-256 before installing):
+Or, on either, the install script (it checks the download's SHA-256 and,
+on a Mac, its signature, before installing):
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/Matiyas-H/lidless-installer/main/install.sh | sh
