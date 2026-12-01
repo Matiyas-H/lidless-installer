@@ -11,8 +11,8 @@ This repository holds the released `lidless` command-line tool only.
 On a Mac, with Homebrew:
 
 ```sh
-brew tap Matiyas-H/lidless-installer https://github.com/Matiyas-H/lidless-installer
-brew install --cask Matiyas-H/lidless-installer/lidless
+brew tap omnia-v/lidless-installer https://github.com/omnia-v/lidless-installer
+brew install --cask omnia-v/lidless-installer/lidless
 ```
 
 (The tap line gives the full address: the repository is not named
@@ -24,15 +24,15 @@ and notarized by Apple; nothing is built, so it needs no developer tools.
 On Linux, with Homebrew:
 
 ```sh
-brew tap Matiyas-H/lidless-installer https://github.com/Matiyas-H/lidless-installer
-brew install Matiyas-H/lidless-installer/lidless
+brew tap omnia-v/lidless-installer https://github.com/omnia-v/lidless-installer
+brew install omnia-v/lidless-installer/lidless
 ```
 
 Or, on either, the install script (it checks the download's SHA-256 and,
 on a Mac, its signature, before installing):
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Matiyas-H/lidless-installer/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/omnia-v/lidless-installer/main/install.sh | sh
 ```
 
 ## Get a sandbox

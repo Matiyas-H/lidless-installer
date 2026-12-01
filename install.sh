@@ -1,9 +1,9 @@
 #!/bin/sh
 # Lidless installer: downloads the latest release for this machine, checks
 # its SHA-256 against the release's checksum file, and installs `lidless`.
-#   curl -fsSL https://raw.githubusercontent.com/Matiyas-H/lidless-installer/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/omnia-v/lidless-installer/main/install.sh | sh
 set -eu
-REPO="Matiyas-H/lidless-installer"
+REPO="omnia-v/lidless-installer"
 # The team whose Developer ID signs the macOS binaries. Empty in the
 # source; the release writes it in (scripts/release.sh).
 TEAM="7U84DHH7MJ"
