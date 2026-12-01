@@ -44,6 +44,11 @@ lidless join LJ1...   # once: makes your key, waits while your sandbox is made
 lidless signin        # once: sign in to Claude inside your sandbox
 ```
 
+`join` also adds Lidless's plugin to Claude Code and Codex, and a few
+lines to your shell profile (between `# >>> lidless` markers) that let a
+session reopen in its window when it comes back; open a new terminal
+tab afterwards. After updating Lidless, run `lidless plugin`.
+
 (If you run the installation yourself: `lidless setup`, then `lidless signin`.)
 
 ## Use
