@@ -64,6 +64,13 @@ In a Claude Code window:
 While a session is away, what you type in its window is held, so the two
 copies cannot drift apart.
 
+Two sessions of the same folder can both be in the cloud: they share
+its copy there, as they share the folder on the laptop. The second
+brings what changed in the folder on the laptop meanwhile; if a file
+was changed both on the laptop and in the cloud, it says which and
+stays on the laptop. The first to come back brings its conversation;
+the folder's files come back with the last.
+
 If a move needs an answer first (a large first move, secret files, a folder
 without git), it says what it found and moves nothing until you answer:
 `/lidless:yes` or `/lidless:no`. In a window that was opened before an
@@ -138,10 +145,12 @@ leaves the laptop. Back it up once: `lidless key backup`.
   removes project copies you have not used lately when a move needs the
   room; `lidless forget FOLDER` removes one project's copy now. Your
   laptop's copy is never touched.
-- **A return says "not enough free disk space":** that is your laptop's
-  own disk. Lidless brings nothing back that would leave less than 5%
-  of it free (at least 5 GB, at most 20 GB); the session stays in the
-  cloud until there is room.
+- **A return says "This laptop's disk is too full":** that is your
+  laptop's own disk. A return of under 1 GB (most are: a conversation
+  and the files it changed) leaves at least 5 GB free; a larger one
+  leaves 5% of the disk (at least 5 GB, at most 20 GB). The session
+  stays in the cloud until there is room; `lidless status` warns while
+  a session is in the cloud and the disk is that full.
 - **Ctrl+C during a move** undoes it after the step under way, and the
   session stays on the laptop. Ctrl+C again stops at once; the next
   `lidless` command then finishes the move or undoes it.
