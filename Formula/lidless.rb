@@ -8,18 +8,18 @@
 class Lidless < Formula
   desc "Move a running Claude Code session to your cloud sandbox and back"
   homepage "https://github.com/omnia-v/lidless-installer"
-  version "0.30.1"
+  version "0.30.2"
 
   # The addresses are given outside any platform block: Homebrew checks
   # every file of a tap when it is added, on a Mac too, and a formula
   # with no address there made the whole tap invalid, the cask with it
   # (2026-12-01). depends_on :linux keeps it from installing on a Mac.
-  url "https://github.com/omnia-v/lidless-installer/releases/download/v0.30.1/lidless_linux_amd64.tar.gz"
-  sha256 "677853e5a3d595d96c787c0aa6104e9078f0fe72611392e9b2b48b50f2d80e80"
+  url "https://github.com/omnia-v/lidless-installer/releases/download/v0.30.2/lidless_linux_amd64.tar.gz"
+  sha256 "6cf0809f8b3a783d9424da697018d9112c10eb6fca3acc63f3c50bdb40fd76be"
 
   on_arm do
-    url "https://github.com/omnia-v/lidless-installer/releases/download/v0.30.1/lidless_linux_arm64.tar.gz"
-    sha256 "4292c2310909e355c19f2b5befeb0791136186cde3448f91eb09d4eb985cbfec"
+    url "https://github.com/omnia-v/lidless-installer/releases/download/v0.30.2/lidless_linux_arm64.tar.gz"
+    sha256 "4642b34a90cf40e3fb1f9fd056721887298af387de67e69751392cf6eac0521a"
   end
 
   depends_on :linux
